@@ -71,7 +71,7 @@ A full-stack B2B SaaS application that connects to AWS/Azure/GCP accounts, ident
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/cloudwaste.git
+   git clone https://github.com/mixtecorporation-creator/cloudwaste.git
    cd cloudwaste
    ```
 
